@@ -3,6 +3,7 @@
 - [Automatic Reference Counting](https://en.wikipedia.org/wiki/Automatic_Reference_Counting) (faster) vs. [Garbage Collection](https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)) (slower).
 - [Baking Pi – Operating Systems Development](https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/) – for Raspberry Pi v1; a bit outdated.
 - [OSDev Wiki | Bare Bones](https://wiki.osdev.org/Bare_Bones).
+- [Stack Overflow | Write an OS for Raspberry Pi in C](https://raspberrypi.stackexchange.com/questions/8635/write-an-os-for-raspberry-pi-in-c).
 
 ## Existing operating systems
 - [RISC OS](https://www.riscosopen.org/content/downloads/raspberry-pi) for the Raspberry Pi – fast and lightweight (vs. [these guys](https://www.maketecheasier.com/best-lightweight-operating-systems-raspberry-pi/)).
