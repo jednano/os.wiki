@@ -3,3 +3,4 @@
 - [Automatic Reference Counting](https://en.wikipedia.org/wiki/Automatic_Reference_Counting) (faster) vs. [Garbage Collection](https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)) (slower).
 - [Singularity (Operating System)](https://en.wikipedia.org/wiki/Singularity_%28operating_system%29) – Internal security uses type safety instead of hardware memory protection.
 - [Baking Pi – Operating Systems Development](https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/) – for Raspberry Pi v1; a bit outdated.
+- [OSDev Wiki | Bare Bones](https://wiki.osdev.org/Bare_Bones).
