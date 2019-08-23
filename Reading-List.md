@@ -4,6 +4,7 @@
 - [Baking Pi – Operating Systems Development](https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/) – for Raspberry Pi v1; a bit outdated.
 - [OSDev Wiki | Bare Bones](https://wiki.osdev.org/Bare_Bones).
 - [Stack Overflow | Write an OS for Raspberry Pi in C](https://raspberrypi.stackexchange.com/questions/8635/write-an-os-for-raspberry-pi-in-c).
+- [Programming from the Ground Up](https://www.amazon.com/Programming-Ground-Up-Jonathan-Bartlett/dp/1540831825/ref=sr_1_2?crid=2FN3GI6PGF70Q&keywords=programming+from+the+ground+up&qid=1566589425&s=books&sprefix=programming+from+the+ground+up%2Caps%2C146&sr=1-2)
 
 ## Existing operating systems
 - [RISC OS](https://www.riscosopen.org/content/downloads/raspberry-pi) for the Raspberry Pi – fast and lightweight (vs. [these guys](https://www.maketecheasier.com/best-lightweight-operating-systems-raspberry-pi/)).
