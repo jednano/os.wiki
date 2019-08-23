@@ -5,5 +5,5 @@
 - [OSDev Wiki | Bare Bones](https://wiki.osdev.org/Bare_Bones).
 
 ## Existing operating systems
-- [RISC OS](https://www.riscosopen.org/content/downloads/raspberry-pi) for the Raspberry Pi – fast and lightweight.
+- [RISC OS](https://www.riscosopen.org/content/downloads/raspberry-pi) for the Raspberry Pi – fast and lightweight (vs. [these guys](https://www.maketecheasier.com/best-lightweight-operating-systems-raspberry-pi/)).
 - [Singularity (Operating System)](https://en.wikipedia.org/wiki/Singularity_%28operating_system%29) – Internal security uses type safety instead of hardware memory protection.
