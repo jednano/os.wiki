@@ -1,0 +1,8 @@
+Welcome to the os wiki!
+
+## Reading list
+
+- [Raspberry Pi OS](https://github.com/s-matyukevich/raspberry-pi-os) – Learning operating system development using Linux kernel and Raspberry Pi.
+- [Linux Device Drivers](https://www.amazon.com/Linux-Device-Drivers-Jonathan-Corbet/dp/0596005903/ref=sr_1_2?crid=18Z3CW6495G3I&keywords=linux+device+drivers+4th+edition&qid=1566542289&s=gateway&sprefix=linux+device+drivers%2Caps%2C151&sr=8-2).
+- [Automatic Reference Counting](https://en.wikipedia.org/wiki/Automatic_Reference_Counting) (faster) vs. [Garbage Collection](https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)) (slower).
+- [Singularity (Operating System)](https://en.wikipedia.org/wiki/Singularity_%28operating_system%29) – Internal security uses type safety instead of hardware memory protection.
